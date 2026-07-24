@@ -5,14 +5,14 @@ A robust, production-ready RESTful API for a Blog Management System built with *
 ---
 
 ## 🌐 Live URL & Repository
-- **Live Server:** [https://your-app-name.onrender.com](https://your-app-name.onrender.com)
-- **GitHub Repository:** [https://github.com/your-username/your-repo-name](https://github.com/your-username/your-repo-name)
+- **Live Server:** [https://blog-project-backend-fxrv.onrender.com](https://blog-project-backend-fxrv.onrender.com)
+- **GitHub Repository:** [https://github.com/RajibDesai/blog-project-backend](https://github.com/RajibDesai/blog-project-backend)
 
 ---
 
 ## 🔑 Admin Credentials (For Testing)
-- **Email:** `admin@example.com`
-- **Password:** `Admin@1234`
+- **Email:** `desai@example.com`
+- **Password:** `mySecurePassword12345`
 
 ---
 
@@ -59,5 +59,5 @@ A robust, production-ready RESTful API for a Blog Management System built with *
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
+   git clone [https://github.com/RajibDesai/blog-project-backend.git](https://github.com/RajibDesai/blog-project-backend.git)
+   cd blog-project-backend
