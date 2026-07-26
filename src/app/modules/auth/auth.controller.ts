@@ -1,3 +1,4 @@
+// src/app/modules/auth/auth.controller.ts
 import { RequestHandler } from 'express';
 import httpStatus from 'http-status';
 import { AuthService } from './auth.service';
