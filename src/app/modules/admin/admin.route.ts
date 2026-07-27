@@ -8,14 +8,14 @@ import { AdminValidation } from './admin.validation';
 const router = express.Router();
 
 router.patch(
-  '/users/block/:userId',
+  '/users/:userId/block',
   auth('admin'),
   validateRequest(AdminValidation.userIdParamValidationSchema),
   AdminController.blockUser,
 );
 
 router.delete(
-  '/blogs/delete/:id',
+  '/blogs/:id',
   auth('admin'),
   validateRequest(AdminValidation.blogIdParamValidationSchema),
   AdminController.deleteBlog,
