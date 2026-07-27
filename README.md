@@ -7,6 +7,7 @@ A robust, production-ready RESTful API for a Blog Management System built with *
 ## 🌐 Live URL & Repository
 - **Live Server:** [https://blog-project-backend-fxrv.onrender.com](https://blog-project-backend-fxrv.onrender.com)
 - **GitHub Repository:** [https://github.com/RajibDesai/blog-project-backend](https://github.com/RajibDesai/blog-project-backend)
+- **Project Overview Video:** [https://www.loom.com/share/9f1203f20d1b42a4a5e3f0e304274bb8](https://www.loom.com/share/9f1203f20d1b42a4a5e3f0e304274bb8)
 
 ---
 
